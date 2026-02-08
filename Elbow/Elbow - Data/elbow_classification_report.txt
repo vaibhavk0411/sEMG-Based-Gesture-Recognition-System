@@ -1,0 +1,11 @@
+                 precision    recall  f1-score   support
+
+15 degree vk[1]       0.94      0.96      0.95      1876
+30 degree vk[1]       0.92      0.92      0.92      1917
+             45       0.94      0.92      0.93      2041
+             60       0.96      0.95      0.96      1892
+             90       0.96      0.96      0.96      1907
+
+       accuracy                           0.94      9633
+      macro avg       0.94      0.94      0.94      9633
+   weighted avg       0.94      0.94      0.94      9633

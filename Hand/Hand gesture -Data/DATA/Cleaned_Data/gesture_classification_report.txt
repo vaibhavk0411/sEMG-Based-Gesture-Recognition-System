@@ -1,0 +1,14 @@
+                         precision    recall  f1-score   support
+
+      fist_at_30_Export       0.03      0.00      0.01      1592
+      fist_at_60_Export       0.14      0.55      0.22      1551
+      palm_at_30_Export       0.03      0.01      0.02      1506
+      palm_at_60_Export       0.04      0.08      0.06      1540
+ pronation_at_30_export       0.37      0.06      0.10      1563
+ pronation_at_60_export       0.00      0.00      0.00      1516
+supination_at_30_export       0.00      0.00      0.00      1522
+supination_at_60_export       0.34      0.28      0.31      1522
+
+               accuracy                           0.12     12312
+              macro avg       0.12      0.12      0.09     12312
+           weighted avg       0.12      0.12      0.09     12312

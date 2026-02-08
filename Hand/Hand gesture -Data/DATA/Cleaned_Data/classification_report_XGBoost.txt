@@ -1,0 +1,27 @@
+Best model: XGBoost
+
+CV results (mean ± std):
+RandomForest: 0.9957 ± 0.0010
+SVM: 0.9921 ± 0.0019
+XGBoost: 0.9955 ± 0.0012
+
+Validation accuracies:
+RandomForest: 0.9946
+SVM: 0.9919
+XGBoost: 0.9957
+
+TEST Classification Report:
+                         precision    recall  f1-score   support
+
+  30_degree_fist_export     1.0000    1.0000    1.0000       239
+  60_degree_fist_export     1.0000    0.9957    0.9978       233
+      open_at_30_export     0.9910    0.9690    0.9799       226
+      open_at_60_export     0.9746    0.9957    0.9850       231
+ pronation_at_30_export     1.0000    1.0000    1.0000       234
+ pronation_at_60_export     1.0000    1.0000    1.0000       228
+supination_at_30_export     0.9870    1.0000    0.9935       228
+supination_at_60_export     1.0000    0.9912    0.9956       228
+
+               accuracy                         0.9940      1847
+              macro avg     0.9941    0.9940    0.9940      1847
+           weighted avg     0.9941    0.9940    0.9940      1847
